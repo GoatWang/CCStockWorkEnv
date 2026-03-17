@@ -191,7 +191,7 @@ ctb 是連接 Claude Code 與 Telegram 的橋梁，讓你可以在手機上透�
 git clone https://github.com/GoatWang/claude-telegram-bot.git
 cd claude-telegram-bot
 bun install
-bun build --compile src/cli/index.ts --outfile /usr/local/bin/ctb
+bun build --compile src/cli/index.ts --outfile /opt/homebrew/bin/ctb
 ```
 
 **方法二：從原始碼直接執行**

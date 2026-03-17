@@ -42,3 +42,4 @@ tool_scripts/financial_calc/_health_check_results.json
 
 # Claude worktrees
 .claude/worktrees/
+.oysterun
